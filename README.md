@@ -35,11 +35,21 @@ DCS650-Project/
 
 ## Dataset
 
-The project uses PriceCatcher, Item Lookup and Premise Lookup datasets from the Department of Statistics Malaysia (DOSM).
+This project uses three datasets from the Department of Statistics Malaysia (DOSM) through the PriceCatcher dataset collection.
 
-Dataset source: https://open.dosm.gov.my/
+| Dataset | Description |
+|---|---|
+| PriceCatcher | Contains retail price transaction records, including date, premise code, item code and price. |
+| Item Lookup | Provides product details such as item names, units and categories. |
+| Premise Lookup | Provides retail premise information, including premise names, addresses, types, states and districts. |
 
-**Note:** Raw and processed datasets are not included because of their large file sizes.
+**Data Coverage:** January 2023 to December 2026 (December 2026 records are available up to 6 December 2026).
+
+**Final Integrated Dataset:** 102,249,528 records after data cleaning and integration.
+
+**Data Source:** [OpenDOSM – Department of Statistics Malaysia](https://open.dosm.gov.my/)
+
+**Note:** Raw and processed datasets are not included in this repository due to their large file sizes.
 
 ## Project Implementation
 
