@@ -63,7 +63,7 @@ This project uses three datasets from the Department of Statistics Malaysia (DOS
 
 **Final Integrated Dataset:** 102,249,528 records after data cleaning, integration and validation.
 
-The raw datasets are not included in this repository due to their large file sizes. The exported CSV datasets used for the Power BI dashboard are included in the `powerbi_data` directory.
+The exported CSV datasets used for the Power BI dashboard are included in the `powerbi_data` directory.
 
 ## Project Implementation
 
